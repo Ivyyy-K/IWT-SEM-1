@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .flex-a{
+            background-color: rgb(110, 246, 221);
+            border: 2px solid rgb(105, 53, 227);
+            display:flex;
+            width: 400px;
+            /* flex-direction: column; */
+            /* flex-direction: column-reverse; */
+            /* flex-direction: row-reverse; 54321 ke jaise display*/
+            /* flex-wrap:wrap;  */
+            /* flex flow if direction and wrap dono use krne hai */
+            /* flex-flow: row-reverse wrap; */
+
+        }
+        .flex-b{
+            background-color: rgb(109, 136, 245);
+            border: 2px solid rgb(237, 122, 122);
+            height: 100px;
+            width: 100px;
+display:block;
+       }
+       .a2{
+        flex-grow:10;
+       }
+      .a4{flex-shrink:2;}
+<!--Inline means jitna chahiye utna hi aayega and if width is removed
+    then jitna character ya text hai utna hi child hoga and then in
+    block basically child takes up utni hi space jitni div element ki hai-->
+     
+     
+
+</style>
+</head>
+<body>
+    <div class="flex-a">
+        
+        <div class="flex-b a1">abc</div>
+        <div class="flex-b a2">abc</div>
+        <div class="flex-b a3">abc</div>
+        <div class="flex-b a4">abc</div>
+        <div class="flex-b a5">abc</div>
+    </div>
+
+
+</body>
+</html>
