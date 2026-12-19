@@ -1,0 +1,30 @@
+/* Element Selector + Background Color + Typography */
+body {
+    background-color: #f0f4f8; /* Hex color */
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px; /* px unit */
+    color: rgb(30, 41, 59); /* RGB color */
+    max-width: 80%; /* % unit */
+    margin: 2rem auto; /* rem unit */
+}
+/* ID Selector */
+#main-title {
+    color: #1e3a8a;
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+/* Class Selector */
+.card {
+    background-color: #ffffff;
+    padding: 1.5em; /* em unit */
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+}
+/* Text Styling */
+.highlight-text {
+    color: #047857;
+    font-weight: bold;
+    text-decoration: underline;
+}
