@@ -1,0 +1,23 @@
+Client-Server Architecture is a network model in which a client requests services or resources from a server, and the server processes the request and sends a response.
+Working:
+1.Client sends an HTTP request.
+2.Server processes the request.
+•	3.Server sends an HTTP response.
+4. Browser displays the webpage.
+
+Launch Browser: Open Google Chrome.
+Navigate to Target Website: Enter https://chitkara.edu.in in the URL address bar and press Enter.
+Open Developer Tools: Press F12 (or right-click anywhere on the page and select Inspect).
+Select Network Panel: Navigate to the Network tab from the top navigation bar.
+Reload and Capture Traffic: Press Ctrl + R (or F5) to reload the webpage and record network activity.
+Inspect Requests and Headers:
+•	Select the primary document request (chitkara.edu.in) from the list.
+•	Under the Headers tab, examine the General section (Request URL, Request Method: GET, Status Code: 200 OK).
+•	Examine Request Headers (Host, User-Agent, Accept) and Response Headers (Content-Type, Server, Date).
+•	Select the Response / Preview tab to inspect the raw HTML document returned by the server.
+
+Common status codes:
+•	200 OK: Everything worked and the server sent back what you asked for.
+•	301 Moved Permanently: The page or endpoint moved to a new URL for good.
+•	404 Not Found: Nothing exists at that URL (typo, deleted page, or wrong route).
+•	500 Internal Server Error: The request reached the server, and something broke on the server side.

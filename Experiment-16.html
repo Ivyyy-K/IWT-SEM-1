@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Notice Board</title>
+    <style>
+        * {box-sizing: border-box;}
+        body {
+            background-color: #0e523e; 
+            font-family: Arial, sans-serif;
+            color: #1f2937;
+            max-width: 650px;
+            margin: 30px auto;
+            padding: 15px;
+            line-height: 1.6;        }
+                .board {
+            background-color: #bdf3e5;
+            padding: 25px;
+            border: 1px solid #bfd7f4;
+            border-radius: 6px;
+        }
+        h1 {
+            color: #1e3a8a;
+            margin-top: 0;
+        }
+        h1::before {
+            content: "★ ";
+            color: #d97706;
+        }
+
+        h1::after {
+            content: " ★";
+            color: #d97706;
+        }
+        .urgent::before {
+            content: "NEW";
+            background-color: #dc2626;
+            color: #ffffff;
+            font-size: 11px;
+            font-weight: bold;
+            padding: 2px 6px;
+            border-radius: 3px;
+            margin-right: 8px;
+        }
+        a[target="_blank"]::after {
+            content: " ↗";
+            font-weight: bold;
+        }
+        .intro::first-letter {
+            font-size: 28px;
+            font-weight: bold;
+            color: #1e3a8a;
+        }
+        ul {
+            padding-left: 0;
+            list-style: none;
+        }
+        li {
+            padding: 10px 12px;
+            border: 1px solid #e2e8f0;
+            margin-bottom: 8px;
+            border-radius: 4px;
+        }
+            li:nth-child(even) {
+            background-color: #f8fafc;
+        }
+        li:first-child {
+            border-left: 4px solid #1e3a8a;
+        }
+        li:hover {
+            background-color: #dbeafe;
+        }
+        a {
+            color: #1e3a8a;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+            color: #b45309;
+        }
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 10px;
+            border: 1px solid #94a3b8;
+            border-radius: 4px;
+        }
+        input:focus {
+            outline: none;
+            border-color: #1e3a8a;
+            background-color: #eff6ff;
+        }
+    </style>
+</head>
+<body>
+    <main class="board">
+        <h1>Campus Notice Board</h1>
+        <p class="intro">Welcome to the Computer Science department notice board.Stay updated with upcoming labs, workshops, and exam schedules.</p>
+        <ul>
+            <li class="urgent"> Web Technologies Practical Exam scheduled for Friday.</li>
+            <li>Guest lecture on Cloud Computing in Auditorium B.</li>
+            <li>Submit project synopsis before Monday evening.</li>
+            <li>Download the latest syllabus from the <a href="https://www.chitkara.edu.in" target="_blank">University Portal</a>.</li>
+        </ul>
+        <label for="search"><strong>Quick Filter:</strong></label>
+        <input type="text" id="search" placeholder="Click or Tab here to test :focus state...">
+    </main>
+
+</body>
+</html>

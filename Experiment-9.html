@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Student Portal</title>
+</head>
+<body style="background-color: #eef4f8;">
+<nav style="background-color: #1e3a8a; padding: 12px;">
+<a href="#dashboard" style="color: white; margin: 0 15px; "><b>Dashboard</b></a>
+<a href="#courses" style="color: white; margin: 0 15px; "><b>Courses</b></a>
+<a href="#helpdesk" style="color: white; margin: 0 15px; "><b>Help Desk</b></a>
+ </nav>
+ <p style="background-color: #dbeafe;">
+ <b>Notice:</b> Exam forms are due by December 20, 2026.</p>
+ <section id="dashboard" style="background-color: #ffffff; padding: 15px; border: 1px solid #cccccc; margin-bottom: 15px;">
+ <h2>Kanan (Roll No: 2610990123)</h2>
+ <p><b>Course:</b> B.Tech CSE &nbsp;|&nbsp; <b>Attendance:</b> 92%</p>
+ <button onclick="alert('Admit Card Downloaded!')" style="background-color: #1e3a8a; color: white; padding: 8px 15px; border: none; cursor: pointer;">Download Admit Card</button>
+ <button onclick="alert('Opening Fee Receipt...')" style="padding: 8px 15px; cursor: pointer;">View Fee Receipt</button>
+ </section>
+
+ <section id="courses" style="background-color: #ffffff; padding: 15px; border: 1px solid #cccccc; margin-bottom: 15px;">
+ <h2>Enrolled Courses</h2>
+ <ul>
+ <li><b>26CSE0106:</b> Introduction to Web Technologies</li>
+ <li><b>26MAT0102:</b> Engineering Mathematics </li>
+ <li><b>26CSE0101:</b> Structured Programming Concepts</li>
+ </ul>
+ </section>
+
+ <section id="helpdesk" style="background-color: #ffffff; padding: 15px; border: 1px solid #cccccc;">
+ <h2>Student Help Desk</h2>
+ 
+ <label for="topic"><b>Select Issue:</b></label><br>
+ <select id="topic" required style="width: 98%; padding: 6px; margin: 5px 0 12px 0;">
+ <option value="">Choose Category</option>
+ <option>Attendance Issue</option>
+ <option>Exam / Admit Card</option>
+ <option>Hostel / Transport</option>
+ </select><br>
+
+ <label for="query"><b>Message</b></label><br>
+ <textarea id="query" rows="3" placeholder="Enter your query" required style="width: 96%; padding: 6px; margin: 5px 0 12px 0;"></textarea><br>
+
+ <button type="submit" style="background-color: #1e3a8a; color: white; padding: 8px 15px; border: none; cursor: pointer;">Submit</button>
+ <button type="reset" onclick="document.getElementById('msg').style.display='none';" style="padding: 8px 15px; cursor: pointer;">Clear</button>
+ </form>

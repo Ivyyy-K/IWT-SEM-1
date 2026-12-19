@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Registration Portal</title>
+</head><body style="background-color: #fae2cc;">
+ <center><h1>Student Registration</h1>
+ <p>Please fill in your details to register.</p></center>
+ <form action="#" method="post" style="background-color: #ffffff; max-width: 500px; margin: 20px auto; padding: 25px; border: 1px solid #cccccc;">
+ <label for="fullname"><b>Name</b></label><br>
+ <input type="text" id="fullname" name="fullname" placeholder="Enter your name" 
+ minlength="3" maxlength="40" 
+ title="Name should only contain letters and spaces (3-40 characters)." 
+ required style="width: 95%; padding: 8px;"><br><br>
+
+ <label for="age"><b>Age</b></label><br>
+ <input type="number" id="age" name="age" placeholder="Enter your age(17-30)" 
+ min="17" max="30" required style="width: 95%; padding: 8px;"><br><br>
+ 
+ <label for="phone"><b>Mobile Number</b></label><br>
+ <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" 
+ maxlength="10" 
+ title="Enter a valid 10-digit mobile number." 
+ required style="width: 95%; padding: 8px;"><br><br>
+ 
+ <label for="email"><b>Email Address</b></label><br>
+ <input type="email" id="email" name="email" placeholder="student@college.edu" 
+ required style="width: 95%; padding: 8px;"><br><br>
+ 
+ <label for="password"><b>Password</b></label><br>
+ <input type="password" id="password" name="password" placeholder="Min 6, Max 15 characters" 
+ minlength="6" maxlength="15" required style="width: 95%; padding: 8px;"><br><br>
+ 
+ <strong>Gender</strong><br>
+ <input type="radio" id="male" name="gender" required>
+ <label for="male">Male</label>
+ <input type="radio" id="female" name="gender">
+ <label for="female">Female</label>
+ <input type="radio" id="other" name="gender">
+ <label for="other">Other</label><br><br>
+ 
+ <label for="course"><b>Select Course</b></label><br>
+ <select id="course" name="course" required style="width: 99%; padding: 8px;">
+ <option value="">Choose a Course</option>
+ <option value="cse">B.Tech Computer Science</option>
+ <option value="ece">B.Tech Electronics</option>
+ <option value="bca">BCA</option>
+ <option value="bba">BBA</option>
+ </select><br><br>
+ 
+ <strong>Documents Submitted</strong><br>
+ <input type="checkbox" id="doc10" name="docs" value="10th" required>
+ <label for="doc10">10th Marksheet</label><br>
+ <input type="checkbox" id="doc12" name="docs" value="12th">
+ <label for="doc12">12th Marksheet</label><br>
+ <input type="checkbox" id="tc" name="docs" value="tc">
+ <label for="tc">Transfer Certificate</label><br><br>
+ 
+ <label for="address"><strong>Residential Address</strong></label><br>
+ <textarea id="address" name="address" rows="4" placeholder="Enter full address" 
+ minlength="10" maxlength="200" required style="width: 95%; padding: 8px;"></textarea><br><br>
+ 
+ <input type="submit" value="Register" style="background-color: #2c3e50; color: white; padding: 10px 20px; border: none; cursor: pointer;">
+ <input type="reset" value="Clear Form" style="padding: 10px 20px; cursor: pointer;">
+ </form>
+</body>
+</html>

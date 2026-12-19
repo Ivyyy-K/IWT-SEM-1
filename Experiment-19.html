@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal | Bootstrap UI</title>
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body style="background-color: #eef4f8;">
+    <nav class="navbar navbar-expand-md navbar-dark bg-primary mb-4">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Chitkara Student Portal</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portalNav" aria-controls="portalNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="portalNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#profile">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#courses">Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#helpdesk">Help Desk</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main class="container mb-4">
+        <div class="row g-4">
+            <div class="col-md-4" id="profile">
+                <div class="card shadow-sm h-100">
+                    <div class="card-header bg-white fw-bold text-primary">
+                        Student Profile
+                    </div>
+                    <div class="card-body">
+                        <h2 class="h5 card-title">Kanan</h2>
+                        <p class="card-text mb-1"><strong>Roll No:</strong> 2610990123</p>
+                        <p class="card-text mb-1"><strong>Program:</strong> B.Tech CSE</p>
+                        <p class="card-text mb-3"><strong>Attendance:</strong> <span class="badge bg-success">92%</span></p>
+
+                        <div class="d-grid gap-2">
+                            <button type="button" class="btn btn-primary btn-sm" onclick="alert('Downloading Admit Card...')">Download Admit Card</button>
+                            <button type="button" class="btn btn-outline-secondary btn-sm" onclick="alert('Opening Fee Receipt...')">View Fee Receipt</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-8">
+                
+                <div class="card shadow-sm mb-4" id="courses">
+                    <div class="card-header bg-white fw-bold text-primary">
+                        Enrolled Courses (Semester 1)
+                    </div>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item"><strong>26CSE0106:</strong> Internet &amp; Web Technologies</li>
+                        <li class="list-group-item"><strong>26MAT0102:</strong> Engineering Mathematics I</li>
+                        <li class="list-group-item"><strong>26CSE0101:</strong> Problem Solving using C</li>
+                    </ul></div></div></div></div></main></body></html>

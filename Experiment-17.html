@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transforms</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #eef4f8; /* Soft sky-blue background color */
+            font-family: Arial, sans-serif;
+            color: #1f2937;
+            margin: 0;
+            padding: 30px 15px;
+            text-align: center;
+        }
+        @keyframes fadeSlideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes floatBadge {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-6px);
+            }
+        }
+
+        header {
+            animation: fadeSlideDown 0.8s ease-out;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            color: #1e3a8a;
+            margin-bottom: 8px;
+        }
+        .live-badge {
+            display: inline-block;
+            background-color: #dbeafe;
+            color: #1e3a8a;
+            font-size: 13px;
+            font-weight: bold;
+            padding: 5px 12px;
+            border-radius: 20px;
+            animation: floatBadge 2.5s infinite ease-in-out;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            max-width: 750px;
+            margin: 0 auto;
+        }
+        .card {
+            background-color: #ffffff;
+            width: 300px;
+            padding: 20px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(30, 58, 138, 0.12);
+        }
+        .img-box {
+            overflow: hidden;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            background-color: #1e3a8a;
+        }
+
+        .img-box img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s ease;
+        }
+
+        .card:hover .img-box img {
+            transform: scale(1.08) rotate(1.5deg);
+        }
+        .btn {
+            background-color: #1e3a8a;
+            color: #ffffff;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+        .btn:hover {
+            background-color: #047857;
+            transform: scale(1.05);
+        }
+        .btn:active {
+            transform: scale(0.96);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>CSS Motion &amp; Animation Lab</h1>
+        <span class="live-badge">Hover over the cards &amp; buttons</span>
+    </header>
+    <main class="gallery">
+        <article class="card">
+            <div class="img-box">
+                <img src="https://picsum.photos/id/180/400/250" alt="Laptop workspace for web development">
+            </div>
+            <h3>Web Design</h3>
+            <p>Hovering smoothly scales the image and lifts the card upward.</p>
+            <button class="btn" onclick="alert('Web Design Selected!')">Explore</button>
+        </article>
+        <article class="card">
+            <div class="img-box">
+                <img src="https://picsum.photos/id/1/400/250" alt="Developer coding on a computer">
+            </div>
+            <h3>UI Animations</h3>
+            <p>Uses CSS keyframes, transitions, and 2D transforms cleanly.</p>
+            <button class="btn" onclick="alert('UI Animations Selected!')">Explore</button>
+        </article>
+    </main>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corrected College Website</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #eef4f8; /* Soft sky-blue background */
+            font-family: Arial, sans-serif;
+            color: #1f2937;
+            margin: 0;
+        }
+
+        nav {
+            background-color: #1e3a8a;
+            padding: 15px;
+            text-align: center; /* Fixed alignment */
+        }
+
+        nav a {
+            color: #ffffff; /* Fixed contrast */
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Layout styles */
+        .container {
+            max-width: 700px;
+            margin: 30px auto;
+            padding: 0 15px;
+            display: flex; /* Replaced broken floats with Flexbox */
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            padding: 25px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            width: 50%;
+        }
+
+        h2 {
+            color: #1e3a8a; /* Fixed 'colour' to 'color' */
+            margin-top: 0;
+        }
+
+        footer {
+            background-color: #1e3a8a;
+            color: #ffffff;
+            text-align: center;
+            padding: 12px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <!-- Fixed anchor IDs and full external HTTPS URL -->
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="https://www.chitkara.edu.in" target="_blank">Official Site</a>
+    </nav>
+
+    <main class="container">
+        <section id="about" class="card">
+            <h2>About College</h2>
+            <p>Empowering students with practical computer science skills.</p>
+        </section>
+
+        <section id="courses" class="card">
+            <h2>Departments</h2>
+            <ul>
+                <li>Computer Science</li>
+                <li>Electronics &amp; Comm.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p style="margin: 0;">&copy; 2026 Chitkara University</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f7f4; /* Soft mint background */
+    font-family: Arial, sans-serif;
+    color: #1f2937;
+    margin: 0;
+    padding: 20px;
+}
+
+.header {
+    background-color: #1b4332; /* Deep forest green header */
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    border-radius: 6px;
+    max-width: 900px;
+    margin: 0 auto 25px auto;
+}
+
+.header h1 {
+    margin: 0;
+}
+
+.menu-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.menu-item {
+    background-color: #ffffff;
+    border: 1px solid #b7e4c7;
+    border-top: 4px solid #2d6a4f; /* Green accent bar */
+    border-radius: 6px;
+    padding: 18px;
+    flex: 1 1 200px; /* Responsive sizing */
+    max-width: 260px;
+}
+
+.menu-item h3 {
+    color: #1b4332;
+    margin-top: 0;
+}
+
+.price {
+    display: inline-block;
+    background-color: #d8f3dc;
+    color: #1b4332;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin-top: 8px;
+}</style>
+<body>
+
+    <header class="header">
+        <h1>Foodie Cafe Menu</h1>
+    </header>
+
+    <main class="menu-container">
+        <div class="menu-item">
+            <h3>Veg Sandwich</h3>
+            <p>Grilled bread with veggies and cheese.</p>
+            <span class="price">Rs.120</span>
+        </div>
+
+        <div class="menu-item">
+            <h3>Masala Dosa</h3>
+            <p>Crispy rice crepe with potato filling.</p>
+            <span class="price">Rs.170</span>
+        </div>
+
+        <div class="menu-item">
+            <h3>Cold Coffee</h3>
+            <p>Chilled coffee blended with milk and ice.</p>
+            <span class="price">Rs.80</span>
+        </div>
+
+        <div class="menu-item">
+            <h3>Paneer Wrap</h3>
+            <p>Soft tortilla stuffed with spiced paneer.</p>
+            <span class="price">Rs.140</span>
+        </div>
+    </main>
+
+</body>
+</html>

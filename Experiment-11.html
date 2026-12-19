@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styling Demo</title>
+
+    <!-- 1. EXTERNAL CSS -->
+    <link rel="stylesheet" href="style10.css">
+
+    <!-- 2. INTERNAL CSS -->
+    <style>
+        h2 {
+            color: #b45309;
+            font-size: 1.4rem;
+            border-bottom: 2px solid #fde68a;
+            padding-bottom: 5px;
+        }
+        p {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="card" style="text-align: center;">
+        <h1 id="main-title">Web Technologies Lab</h1>
+        <!-- 3. INLINE CSS -->
+        <p style="color: #64748b; font-style: italic; font-size: 0.95rem;">
+            Demonstrating Inline, Internal, and External CSS
+        </p>
+    </header>
+
+    <main class="card">
+        <h2>Typography &amp; Text Styling</h2>
+        <p>
+            This paragraph uses standard font sizing, line spacing, and a 
+            <span class="highlight-text">styled class selector</span> from our external stylesheet.
+        </p>
+        <p style="letter-spacing: 1px; background-color: #fef3c7; padding: 8px;">
+            This line uses inline CSS for a soft highlight background and wider letter spacing.
+        </p>
+    </main>
+
+</body>
+</html>

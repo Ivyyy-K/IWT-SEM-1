@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <style>
+                body {
+            background-color: #eef4f8;
+            font-family: Arial, sans-serif;
+            color: #1f2937;
+            line-height: 1.6;
+            max-width: 650px;
+            margin: 30px auto;
+            padding: 15px;
+        }
+
+           .profile-card {
+            background-color: #ffffff;
+            padding: 20px;
+            border: 1px solid #cbd5e1;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            color: gray;          /* Lowest specificity (0,0,1) - overridden */
+        }
+        .student-title {
+            color: green;        
+        }
+        #student-name {
+            color: #1e3a8a;      
+            margin-top: 0;
+        }
+
+           .skills-list li {
+            color: #047857;
+            font-weight: bold;
+        }
+
+            h2, h3 {
+            color: #1e3a8a;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 4px;
+        }
+
+           a[target="_blank"] {
+            color: #b45309;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="profile-card">
+        <h1 id="student-name" class="student-title">Kanan</h1>
+        <p><strong>Course:</strong> B.Tech Computer Science (Semester 1)</p>
+        <img src="man.jpg" alt="Photo" width="80" height="80" style="border: 1px solid #b89494;">
+        <p>I enjoy building clean, accessible websites and learning core web technologies.</p>
+    </header>
+    <main class="profile-card">
+        <h2>Technical Skills</h2>
+           <ul class="skills-list">
+            <li>HTML5 &amp; Semantic Structure</li>
+            <li>CSS Selectors &amp; Styling</li>
+            <li>C Programming</li>
+        </ul>
+        <h3>Connect</h3>
+        <p>
+            <a href="https://github.com" target="_blank">GitHub Profile</a> | 
+            <a href="mailto:kanan@chitkara.edu.in">Email Me</a>
+        </p>
+    </main>
+</body>
+</html>

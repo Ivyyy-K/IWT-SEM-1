@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Chronicle | Responsive News Portal</title>
+    <style>
+        * {box-sizing: border-box;}
+        body {
+            background-color: #f3f4f6;  
+            font-family: Arial, sans-serif;
+            color: #1f2937;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;           
+            font-size: 1rem;             
+            line-height: 1.5;
+        }
+        header {
+            background-color: #1e293b;
+            color: #ffffff;
+            text-align: center;
+            padding: 3vh 4vw;           
+        }
+        header h1 {
+            margin: 0;
+            font-size: 1.75rem;
+        }
+        .container {
+            width: 92vw;                 
+            max-width: 1100px;
+            margin: 2rem auto;
+            display: flex;
+            flex-direction: column;      
+            gap: 1.25rem;
+        }
+        .news-card {
+            background-color: #ffffff;
+            padding: 1.25em;             
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+        }
+        .news-card h2 {
+            color: #1e293b;
+            margin-top: 0;
+            font-size: 1.25rem;
+        }
+        .tag {
+            display: inline-block;
+            background-color: #dbeafe;
+            color: #1e40af;
+            font-size: 0.8rem;
+            font-weight: bold;
+            padding: 0.2em 0.6em;
+            border-radius: 4px;
+            margin-bottom: 0.5rem;
+        }
+        footer {
+            background-color: #1e293b;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 1rem;
+            font-size: 0.9rem;
+        }
+            @media (min-width: 600px) {
+            header h1 {
+                font-size: 2.2rem;
+            }
+               .container {
+                flex-direction: row;     
+                flex-wrap: wrap;
+            }
+            .news-card {
+                flex: 1 1 45%;           
+            }
+        }
+        @media (min-width: 992px) {
+            .news-card {
+                flex: 1 1 30%;          
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>The Daily Chronicle</h1>
+        <p>Latest Campus &amp; World Headlines</p>
+    </header>
+
+    <H1>BREAKING NEWS!!
+    </H1>
+    <H3>Lorem ipsum dolor sit amet consectetur adipisicing elit. Et, perspiciatis ea! Quia et tempora, velit soluta pariatur nulla, omnis alias ratione possimus ipsa ipsum? Optio voluptate quis eos. Enim, eos perspiciatis voluptatum consectetur ullam perferendis qui eveniet earum inventore blanditiis, repudiandae nemo atque sed similique laboriosam deleniti delectus harum maxime.</H3></body></html>

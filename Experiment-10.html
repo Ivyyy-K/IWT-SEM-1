@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Student Portal </title>
+</head>
+<body style="background-color: #eef4f8;color: #271111; ">
+
+ <header style="background-color: #ffffff; padding: 15px; border: 1px solid #e3d7d7; margin-bottom: 10px; ">
+ <h1 style="margin: 8px 0 4px 0; color: #8a1e1e;">Chitkara University Student Portal</h1>
+ <p style="margin: 0;">Academic Session 2026–2027</p>
+ </header>
+
+ <nav aria-label="Primary Portal Navigation" style="background-color: #8a1e1e; padding: 12px; margin-bottom: 15px;">
+ <a href="#dashboard" style="color: #ffffff; margin: 0 15px; font-weight: bold;">Dashboard</a>
+ <a href="#courses" style="color: #ffffff; margin: 0 15px; font-weight: bold;">Enrolled Courses</a>
+ <a href="#helpdesk" style="color: #ffffff; margin: 0 15px; font-weight: bold;">Help Desk Form</a>
+ </nav>
+
+ <div role="region" aria-label="Important Announcement" style="background-color: #fedbdb; color: #8a1e1e; padding: 12px; margin-bottom: 15px;">
+ <b>Important Notice:</b> Semester 1 examination forms must be submitted by December 20, 2026.</div>
+
+ <main id="main-content">
+ <section id="dashboard" aria-labelledby="dash-heading" style="background-color: #ffffff; padding: 18px; border: 1px solid #cbd5e1; margin-bottom: 15px;">
+ <h2 id="dash-heading" style="margin-top: 0; color: #8a1e1e;">Student Profile</h2>
+ <img src="man.jpg" alt="Photo" width="80" height="80" style="border: 1px solid #b89494;">
+ <p><strong>Student Name:</strong> Kanan &nbsp;|&nbsp; <strong>Roll Number:</strong> 2610990123</p>
+ <p><strong>Program:</strong> B.Tech Computer Science &nbsp;|&nbsp; <strong>Attendance:</strong> 92%</p>
+ 
+ <!-- Accessible Buttons with Descriptive Labels -->
+ <button type="button" onclick="alert('Downloading Semester 1 Admit Card...')" style="background-color: #8a1e1e; color: #ffffff; padding: 10px 16px; border: none; cursor: pointer; font-weight: bold;">
+ Download Semester 1 Admit Card
+ </button>
+ <button type="button" onclick="alert('Opening Tuition Fee Receipt...')" style="background-color: #e2e8f0; color: #271111; padding: 10px 16px; border: 1px solid #94a3b8; cursor: pointer;">
+ View Tuition Fee Receipt
+ </button>
+ </section>
+
+ <!-- Section 2: Courses -->
+ <section id="courses" aria-labelledby="courses-heading" style="background-color: #ffffff; padding: 18px; border: 1px solid #cbd5e1; margin-bottom: 15px;">
+ <h2 id="courses-heading" style="margin-top: 0; color: #8a1e1e;">Enrolled Courses</h2>
+ <ul>
+ <li><strong>26CSE0106:</strong> Introduction to Web Technologies</li>
+ <li><strong>26MAT0102:</strong> Engineering Mathematics </li>
+ <li><strong>26CSE0101:</strong> Structured Programming Concepts</li>
+ </ul>
+ </section>
+
+ <section id="helpdesk" aria-labelledby="help-heading" style="background-color: #ffffff; padding: 18px; border: 1px solid #cbd5e1; margin-bottom: 15px;">
+ <h2 id="help-heading" style="margin-top: 0; color: #8a1e1e;">Student Help Desk Form</h2>
+ <p id="form-instructions">Fields marked with an asterisk (*) are required.</p>
+
+ <form aria-describedby="form-instructions" onsubmit="event.preventDefault(); document.getElementById('status-msg').style.display='block';">
+ <fieldset style="border: 1px solid #cbd5e1; padding: 12px; margin-bottom: 15px;">
+ <legend><strong>Student Query Details</strong></legend>
+
+ <label for="student-email"><strong>University Email Address *</strong></label><br>
+ <input type="email" id="student-email" name="student-email" required aria-required="true" placeholder="kanan@chitkara.edu.in" style="width: 96%; padding: 8px; margin: 5px 0 12px 0;"><br>
+
+ <label for="issue-category"><strong>Select Issue Category *</strong></label><br>
+ <select id="issue-category" name="issue-category" required aria-required="true" style="width: 98%; padding: 8px; margin: 5px 0 12px 0;">
+ <option value="">-- Choose a Category --</option>
+ <option value="attendance">Attendance Correction</option>
+ <option value="exam">Exam / Admit Card</option>
+ <option value="hostel">Hostel / Transport</option>
+ </select><br>
+
+ <label for="query-details"><strong>Describe Your Issue</strong></label><br>
+ <textarea id="query-details" name="query-details" rows="3" required aria-required="true" placeholder="Explain your issue clearly..." style="width: 96%; padding: 8px; margin: 5px 0 8px 0;"></textarea>
+ </fieldset>
+
+ <button type="submit" style="background-color: #8a1e1e; color: #ffffff; padding: 10px 18px; border: none; cursor: pointer; font-weight: bold;">
+ Submit Help Desk Request
+ </button>
+ <button type="reset" onclick="document.getElementById('status-msg').style.display='none';" style="background-color: #e2e8f0; color: #111827; padding: 10px 18px; border: 1px solid #94a3b8; cursor: pointer;">
+ Clear Form
+ </button>
+ </form>
+
+ <div id="status-msg" role="status" aria-live="polite" style="display: none; background-color: #dcfce7; color: #166534; padding: 12px; border-left: 4px solid #16a34a; margin-top: 15px;">
+ <strong>Success:</strong> Your help desk request has been submitted. Reference ID: #4082.
+ </div>
+ </section>
+
+ </main>
+ <footer style="text-align: center; padding: 10px; color: #513737;">
+ <p>&copy; 2026 Chitkara University</p>
+ </footer>
+
+</body>
+</html>
